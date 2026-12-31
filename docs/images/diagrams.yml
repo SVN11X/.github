@@ -1,0 +1,14 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../.github/docs/images
+
+diagrams:
+  defaults:
+    format: steps
+    title: {es: "¿De dónde sale un archivo común?", en: "Where does a shared file come from?"}
+    alt:
+      es: "Los archivos comunes están en este repositorio, GitHub los usa y aparecen en otro repositorio de SVN11X que no tenga el suyo."
+      en: "The shared files are in this repository, GitHub uses them and they appear in another SVN11X repository that has none of its own."
+    cards:
+      - {role: rule, icon: document, es: ["Aquí", "archivos comunes"], en: ["Here", "shared files"]}
+      - {brand: github, es: ["GitHub", "los usa"], en: ["GitHub", "uses them"]}
+      - {role: ok, icon: folder, es: ["Otro proyecto", "si no tiene uno"], en: ["Other project", "if it has none"]}
